@@ -1,5 +1,6 @@
 {
   "name": "@openmrs/esm-patient-communications",
+  "private": true,
   "version": "1.0.0",
   "description": "Patient communications microfrontend for OpenMRS 3.x",
   "workspaces": [
@@ -75,5 +76,5 @@
     "*.{ts,tsx}": "eslint --cache --fix --max-warnings 0",
     "*.{css,scss,ts,tsx}": "prettier --cache --write --list-different"
   },
-  "packageManager": "yarn@4.9.1"
+  "packageManager": "yarn@4.10.3"
 }
