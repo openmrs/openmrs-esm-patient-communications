@@ -1,25 +1,18 @@
 ## Requirements
-- [ ] This PR has a title that briefly describes the work done including a [conventional commit](https://o3-docs.openmrs.org/en-US/docs/frontend-modules/contributing/#pull-requests) type prefix and a Jira ticket number if applicable. See existing PR titles for inspiration.
 
-#### For changes to apps
-- [ ]  My work conforms to the [**OpenMRS 3.0 Styleguide**](https://om.rs/styleguide) and [**design documentation**](https://zeroheight.com/23a080e38/p/880723-introduction).
-
-#### If applicable
+- [ ] This PR has a title that briefly describes the work done including the ticket number. If there is a ticket, make sure your PR title includes a [conventional commit](https://o3-docs.openmrs.org/en-US/docs/frontend-modules/contributing/#contributing-guidelines) label. See existing PR titles for inspiration.
+- [ ] My work is based on designs, which are linked or shown either in the Jira ticket or the description below. (See also: [Styleguide](http://om.rs/o3ui))
 - [ ] My work includes tests or is validated by existing tests.
 
 ## Summary
-<!-- Please describe what problems your PR addresses. -->
-<!-- *None* -->
+<!-- Please describe what problems your PR addresses. Keep the summary short; do no simply repeat what the code does, but explain why the code does what it does. -->
 
 ## Screenshots
 <!-- Required if you are making UI changes. -->
-<!-- *None* -->
 
 ## Related Issue
-<!-- Paste the link to the Jira ticket here if one exists. -->
+<!-- Paste the link to the Jira ticket here. -->
 <!-- https://issues.openmrs.org/browse/O3- -->
-<!-- *None* -->
 
 ## Other
 <!-- Anything not covered above -->
-<!-- *None* -->
