@@ -13,13 +13,6 @@
   color: colors.$gray-70;
 }
 
-.radioButtonGroup{
-  :global(.cds--radio-button-group--vertical) {
-    gap: spacing.$spacing-05;
-  }
-
-}
-
 .dynamicRow {
   padding-block: spacing.$spacing-05;
 }
