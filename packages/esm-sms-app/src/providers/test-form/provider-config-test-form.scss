@@ -13,13 +13,6 @@
   color: colors.$gray-70;
 }
 
-.radioButtonGroup{
-  :global(.cds--radio-button-group--vertical) {
-    gap: spacing.$spacing-05;
-  }
-
-}
-
 .button {
   height: spacing.$spacing-10;
   display: flex;

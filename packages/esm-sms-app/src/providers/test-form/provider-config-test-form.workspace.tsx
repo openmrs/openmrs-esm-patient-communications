@@ -135,7 +135,6 @@ const ProviderConfigTestForm: React.FC<Workspace2DefinitionProps<ProviderConfigT
                     {...field}
                     invalid={!!error?.message}
                     invalidText={error?.message}
-                    className={styles.radioButtonGroup}
                     orientation="vertical"
                     data-testid="delivery-time"
                   >
